@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Image Gallery</h1>
+
+      <div class="controls">
+        <div>
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="nature">Nature</button>
+          <button class="filter-btn" data-filter="pets">Pets</button>
+          <button class="filter-btn" data-filter="city">City</button>
+        </div>
+
+        <div class="right-controls">
+          <button class="toggle-filter" id="toggleGrayscale">Grayscale</button>
+          <button class="toggle-filter" id="toggleSepia">Sepia</button>
+          <span class="hint">Use ← → Esc keys</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="gallery" class="gallery"></section>
+    </main>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-inner">
+      <button class="nav-btn nav-prev" id="prevBtn">‹</button>
+      <img id="lightboxImg" class="lightbox-img" alt="" />
+      <button class="nav-btn nav-next" id="nextBtn">›</button>
+      <button class="close-btn" id="closeBtn">✕</button>
+      <div class="caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
